@@ -1,3 +1,5 @@
+> 概念讲解模块（`concept_video.py`）已整合到 [book-video](https://github.com/jiawen-w/book-video)。新版请从该仓库获取，本仓库已归档保留原有版本。
+
 # concept-video
 
 输入任意概念词，自动生成带旁白、字幕、动画的讲解视频，并可一键批量上传小红书草稿箱。
